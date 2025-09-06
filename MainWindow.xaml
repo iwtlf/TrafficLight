@@ -1,0 +1,35 @@
+﻿<Window x:Class="TrafficLight.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TrafficLight"
+        mc:Ignorable="d"
+        Title=""
+        WindowStyle="None"
+        SizeToContent="WidthAndHeight"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="True"
+        WindowStartupLocation="CenterScreen">
+    <StackPanel HorizontalAlignment="Center">
+        <Ellipse x:Name="redLight"
+            Width="50"
+            Height="50"
+            Fill="DarkGray"
+            Stroke="Black"
+            MouseDown="PowerOff"/>
+        <Ellipse x:Name="yellowLight"
+            Width="50"
+            Height="50"
+            Fill="DarkGray"
+            Stroke="Black"
+            MouseDown="PowerReady"/>
+        <Ellipse x:Name="greenLight"
+            Width="50"
+            Height="50"
+            Fill="DarkGray"
+            Stroke="Black"
+            MouseDown="PowerOn"/>
+    </StackPanel>
+</Window>
